@@ -4,7 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Val | Backend Developer</title>
-    <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="static/styles/portfolio.css">
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="static/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon_io/site.webmanifest" crossorigin="use-credentials">
+
+  
 </head>
 <body>
   <div class="container">
@@ -13,7 +20,7 @@
       <h2>valentine</h2>
       <nav>
         <a href="https://github.com/val-async">
-            <img src="gh-img2.png" alt="github" class="gh-image">
+            <img src="static/images/gh-img2.png" alt="github" class="gh-image">
         </a>
         <!-- <a href="#contact">Contact</a> -->
       </nav>
@@ -25,9 +32,9 @@
 
       <div class="terminal">
         <p>> stack</p>
-        <p>Django | Python | PostgreSQL | javascript | nodejs | mongoDB | React </p>
+        <p>Python| Django| FastAPI | Golang | PostgreSQL | React </p>
         <p>> focus</p>
-        <p>APIs | Backend | Automation </p>
+        <p>Backend | APIs  | Automation </p>
       </div>
 
       <a href="#projects" class="btn">View My Work</a>
@@ -36,6 +43,20 @@
     <section id="projects">
       <h2 style="margin-bottom: 1.5rem;">Projects</h2>
       <div class="projects">
+
+         <div class="card">
+          <h3> Content moderation API </h3>
+            <div>
+              <p>AI-Powered high performance FastAPI service that uses Deep Learning to moderate text in real-time. 
+              Built with: </p>
+              <p> > Detoxify library</p> 
+              <p> > Redis and Postgres for caching and data persistence</p>
+              <p> > Fully dockerized </p>
+            </div>
+            <a href="https://github.com/val-async/content-moderation-api"  class="btn">
+                github repo
+            </a>
+        </div>
 
         <div class="card">
           <h3>Fitness Tracker</h3>
@@ -56,12 +77,9 @@
             </a>
         </div>
 
-        <!-- <div class="card">
-          <h3>Trend Scraper</h3>
-          <p>Script that extracts and analyzes social media trends.</p>
-        </div>
+       
 
-        <div class="card">
+        <!-- <div class="card">
           <h3>Wallet Tracker</h3>
           <p>Tool for monitoring wallets and analyzing trading behavior.</p>
         </div> -->
