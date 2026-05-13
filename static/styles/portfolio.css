@@ -27,7 +27,7 @@
 
     header {
       display: flex;
-      justify-content: space-between;
+      justify-content:space-between;
       align-items: center;
       margin-bottom: 4rem;
     }
@@ -106,7 +106,10 @@
     }
 
     .btn {
-      display: inline-block;
+       display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+
       margin-top: 1.5rem;
       padding: 0.6rem 1.2rem;
       background: var(--accent);
@@ -121,7 +124,27 @@
       opacity: 0.85;
     }
 
-    .gh-image{
+    .gh-icon{
         width: 30px;
         height: 30px;
     }
+
+    .gh-image{
+        width: 35px;
+        height: 35px;
+    }
+
+    .download-btn{
+        display: inline-block;
+        padding: 0.7rem 1.2rem;
+        background: #60a5fa;
+        color: #0b0f17;
+        border-radius: 10px;
+        font-weight: 600;
+        text-decoration: none;
+        margin-left: 0.8rem;
+    }
+
+  
+
+   
